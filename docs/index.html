@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Observer · Money, Luck, Markets & Gold</title>
+<style>
+  :root{
+    --bg:#0d0f14; --card:#161a22; --line:#2a2f3a; --txt:#e8eaed;
+    --dim:#9aa3b2; --gold:#d4af37; --red:#e0584f; --green:#3fbf7f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--txt);line-height:1.6;padding:0 0 60px}
+  header{text-align:center;padding:60px 20px 40px;border-bottom:1px solid var(--line);
+    background:radial-gradient(circle at 50% 0%,#1a1e28,#0d0f14)}
+  .sig{color:var(--gold);letter-spacing:6px;font-size:13px;text-transform:uppercase}
+  h1{font-size:34px;margin:14px 0 8px;font-weight:700}
+  .sub{color:var(--dim);max-width:640px;margin:0 auto;font-size:15px}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:36px}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:24px;transition:.2s;position:relative;overflow:hidden}
+  .card:hover{border-color:var(--gold);transform:translateY(-3px)}
+  .card .tag{font-size:12px;color:var(--gold);letter-spacing:2px;text-transform:uppercase}
+  .card h2{font-size:21px;margin:8px 0 10px}
+  .card p{color:var(--dim);font-size:14px;min-height:62px}
+  .card a.btn{display:inline-block;margin-top:14px;padding:9px 18px;background:var(--gold);
+    color:#111;font-weight:700;border-radius:8px;text-decoration:none;font-size:13px}
+  .card .free{position:absolute;top:18px;right:18px;font-size:11px;color:var(--green);
+    border:1px solid var(--green);padding:2px 8px;border-radius:20px}
+  .pay{margin-top:44px;background:linear-gradient(135deg,#1c1f29,#12141b);
+    border:1px solid var(--gold);border-radius:14px;padding:30px;text-align:center}
+  .pay h2{color:var(--gold);font-size:23px;margin-bottom:10px}
+  .pay p{color:var(--dim);max-width:600px;margin:0 auto 18px;font-size:14px}
+  .pay a{display:inline-block;margin:6px;padding:10px 20px;background:var(--gold);
+    color:#111;font-weight:700;border-radius:8px;text-decoration:none;font-size:13px}
+  .disc{margin-top:46px;background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:22px;font-size:12.5px;color:var(--dim)}
+  .disc h3{color:var(--txt);font-size:14px;margin-bottom:10px;letter-spacing:1px}
+  .disc ul{margin-left:18px}
+  .disc li{margin:5px 0}
+  footer{text-align:center;color:var(--dim);font-size:12px;margin-top:40px}
+</style>
+</head>
+<body>
+<header>
+  <div class="sig">The Observer · 观弈者</div>
+  <h1>Money · Luck · Markets · Gold</h1>
+  <p class="sub">A bystander at the table for two decades. No bragging, no real name, no pitches —
+  only verified judgments and tools you can open and use. For entertainment & probability study only.</p>
+</header>
+
+<div class="wrap">
+  <div class="grid">
+
+    <div class="card">
+      <span class="free">FREE</span>
+      <div class="tag">Money / 搞钱</div>
+      <h2>Make Money with AI</h2>
+      <p>How ordinary people actually use AI tools to build side income. No hype, no "get rich quick" —
+      just verified workflows and the thinking behind them.</p>
+      <a class="btn" href="#pay">Enter the Library →</a>
+    </div>
+
+    <div class="card">
+      <span class="free">FREE</span>
+      <div class="tag">Lottery / 彩票</div>
+      <h2>Lottery & Probability</h2>
+      <p>Open-and-use lottery archives and AI-assisted number tools for China welfare & sports lottery.
+      Probability learning, not winning promises.</p>
+      <a class="btn" href="#pay">Open Tools →</a>
+    </div>
+
+    <div class="card">
+      <span class="free">FREE</span>
+      <div class="tag">Stocks / 炒股</div>
+      <h2>Stock Market Logic</h2>
+      <p>Daily-updated A-share screening perspectives and market-cycle thinking. Data views, not buy/sell advice.</p>
+      <a class="btn" href="#pay">View Library →</a>
+    </div>
+
+    <div class="card">
+      <span class="free">FREE</span>
+      <div class="tag">Gold / 黄金</div>
+      <h2>Gold & Precious Metals</h2>
+      <p>A simulation sandbox for domestic gold/silver trading logic. Learn the mechanics, don't risk real money blindly.</p>
+      <a class="btn" href="#pay">Try Sandbox →</a>
+    </div>
+
+  </div>
+
+  <div class="pay" id="pay">
+    <h2>🔓 Deep Tool Libraries (Paid)</h2>
+    <p>These are the Observer's full method libraries — deeper data models, daily-updated screens,
+    and advanced toolkits. Hosted on ima (Chinese platform). English readers welcome; content is primarily in Chinese
+    with practical tooling you can apply globally.</p>
+    <a href="https://ima.qq.com/wiki/?shareId=cd7ad0b3bd518c21649acbd8f53b70c0cec673376b76c1c2645fb1b31ae1bb9a" target="_blank" rel="noopener">📈 AI Stock Screener (A-share)</a>
+    <a href="https://ima.qq.com/wiki/?shareId=0015ce30c8c01e020e266afca6c0a907964f575c7a9e3d6ace6304e08f8aa7d5" target="_blank" rel="noopener">🥇 Gold/Silver Sim Sandbox</a>
+    <a href="https://ima.qq.com/wiki/?shareId=88284c0d6d09e4cb5ac553334ea84e4924f815ea2e053cfa12a45b5a8a74ab41" target="_blank" rel="noopener">🎰 Pro Lottery Picker</a>
+    <a href="https://ima.qq.com/wiki/?shareId=6bcb228432ee69371086bc04d372b6e1bf14a5e86ce2457c320933563a0f3b8d" target="_blank" rel="noopener">🎫 Welfare Lottery AI</a>
+    <a href="https://ima.qq.com/wiki/?shareId=d9bcb232b17148d324f527f282869a44206f23fc63f17c3c4914e5b4bbaf5a3e" target="_blank" rel="noopener">⚽ Sports Lottery AI</a>
+  </div>
+
+  <div class="disc">
+    <h3>⚠️ DISCLAIMER</h3>
+    <ul>
+      <li>All content here is for <b>entertainment and probability/statistical study only</b>. It is NOT investment, financial, or trading advice.</li>
+      <li>The Observer <b>does not promise returns, does not recommend specific numbers or stocks, and does not guarantee outcomes</b>.</li>
+      <li>Lotteries are random games — there is no method that guarantees a win. Markets carry real risk; you are responsible for any decision you make.</li>
+      <li>Paid libraries provide analytical perspectives and tooling only. Results vary; no refund is implied by any outcome.</li>
+      <li>By using this site you accept full responsibility for your own actions.</li>
+    </ul>
+  </div>
+
+  <footer>
+    The Observer · 观弈者 — watched the table for 20 years, took no seat.<br>
+    Content updated continuously. Share with credit.
+  </footer>
+</div>
+</body>
+</html>
